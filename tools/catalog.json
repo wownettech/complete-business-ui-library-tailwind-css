@@ -1,0 +1,2284 @@
+{
+  "categories": [
+    {
+      "id": "header",
+      "name": "Header & Navigation",
+      "count": 12,
+      "batch": 1
+    },
+    {
+      "id": "hero",
+      "name": "Hero Banners",
+      "count": 12,
+      "batch": 2
+    },
+    {
+      "id": "about",
+      "name": "About Company",
+      "count": 10,
+      "batch": 2
+    },
+    {
+      "id": "services",
+      "name": "Services & Products",
+      "count": 14,
+      "batch": 3
+    },
+    {
+      "id": "why",
+      "name": "Why Choose Us",
+      "count": 8,
+      "batch": 3
+    },
+    {
+      "id": "stats",
+      "name": "Statistics & Counters",
+      "count": 6,
+      "batch": 4
+    },
+    {
+      "id": "clients",
+      "name": "Clients & Brands",
+      "count": 5,
+      "batch": 4
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio & Projects",
+      "count": 8,
+      "batch": 4
+    },
+    {
+      "id": "industries",
+      "name": "Industries",
+      "count": 5,
+      "batch": 4
+    },
+    {
+      "id": "process",
+      "name": "Process & Workflow",
+      "count": 6,
+      "batch": 5
+    },
+    {
+      "id": "team",
+      "name": "Team",
+      "count": 5,
+      "batch": 5
+    },
+    {
+      "id": "testimonials",
+      "name": "Testimonials & Reviews",
+      "count": 6,
+      "batch": 5
+    },
+    {
+      "id": "blog",
+      "name": "Blog & News",
+      "count": 10,
+      "batch": 6
+    },
+    {
+      "id": "faq",
+      "name": "FAQ",
+      "count": 5,
+      "batch": 6
+    },
+    {
+      "id": "cta",
+      "name": "Call to Action",
+      "count": 7,
+      "batch": 6
+    },
+    {
+      "id": "forms",
+      "name": "Contact & Forms",
+      "count": 10,
+      "batch": 7
+    },
+    {
+      "id": "footer",
+      "name": "Footers",
+      "count": 8,
+      "batch": 7
+    },
+    {
+      "id": "utilities",
+      "name": "Utility & Floating",
+      "count": 18,
+      "batch": 8
+    }
+  ],
+  "types": [
+    {
+      "prefix": "topbar",
+      "name": "Topbar",
+      "category": "header",
+      "height": 90,
+      "view": "desktop",
+      "variants": [
+        "Contact strip",
+        "Announcement bar",
+        "Angled offer"
+      ],
+      "responsive": "Secondary links and extra details hide on small screens. Contact actions stay visible.",
+      "custom": "Edit phone, email and messages in the HTML. In topbar-02 the close button removes the bar until reload."
+    },
+    {
+      "prefix": "header",
+      "name": "Main Header",
+      "category": "header",
+      "height": 260,
+      "view": "desktop",
+      "variants": [
+        "Single row",
+        "Two tier with contact blocks",
+        "Floating bar"
+      ],
+      "responsive": "Below 1024px the links move into a menu button. At 1024px and up the full navigation shows.",
+      "custom": "Swap the logo block for your <img>, then edit the list of links. Update the mobile list too."
+    },
+    {
+      "prefix": "header-centered",
+      "name": "Centered Logo Header",
+      "category": "header",
+      "height": 300,
+      "view": "desktop",
+      "variants": [
+        "Logo over links",
+        "Hanging logo plate",
+        "Editorial with full menu"
+      ],
+      "responsive": "Variations 1 and 2 collapse below 1024px. Variation 3 uses the menu button at every size.",
+      "custom": "Keep left and right link groups the same length so the logo stays balanced."
+    },
+    {
+      "prefix": "header-split",
+      "name": "Split Navigation Header",
+      "category": "header",
+      "height": 260,
+      "view": "desktop",
+      "variants": [
+        "Links either side",
+        "Angled centre plate",
+        "Icon tabs"
+      ],
+      "responsive": "Below 1024px the links move into a menu button. At 1024px and up the full navigation shows.",
+      "custom": "Put the same number of links on each side. Icons in variation 3 are inline SVG you can replace."
+    },
+    {
+      "prefix": "header-sticky",
+      "name": "Sticky Header",
+      "category": "header",
+      "height": 420,
+      "view": "desktop",
+      "variants": [
+        "Shrinks on scroll",
+        "Utility row scrolls away",
+        "Hides on scroll down"
+      ],
+      "responsive": "Stays at the top at all sizes. Scroll inside the preview to test.",
+      "custom": "data-offset sets the scroll distance that triggers the change. The header must sit directly inside <body> or a tall wrapper, or sticky will stop early."
+    },
+    {
+      "prefix": "header-transparent",
+      "name": "Transparent Header",
+      "category": "header",
+      "height": 520,
+      "view": "desktop",
+      "variants": [
+        "Turns solid on scroll",
+        "Glass bar",
+        "Split hero header"
+      ],
+      "responsive": "Below 1024px the links move into a menu button. At 1024px and up the full navigation shows.",
+      "custom": "Place it directly above a hero. It is position:fixed, so give the hero enough top padding."
+    },
+    {
+      "prefix": "dropdown",
+      "name": "Dropdown Navigation",
+      "category": "header",
+      "height": 460,
+      "view": "desktop",
+      "variants": [
+        "Simple list",
+        "Icons and descriptions",
+        "Feature panel"
+      ],
+      "responsive": "Below 1024px the dropdowns become tap-to-open sections.",
+      "custom": "Each dropdown is one [data-dropdown] item. Add data-hover to open on mouse hover as well."
+    },
+    {
+      "prefix": "megamenu",
+      "name": "Mega Menu",
+      "category": "header",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Four columns",
+        "Category tabs",
+        "Image and tiles"
+      ],
+      "responsive": "The panel stacks into one scrollable column on phones and works by tap.",
+      "custom": "Edit columns, categories or tiles in the panel. Replace the placeholder images."
+    },
+    {
+      "prefix": "mobile-nav",
+      "name": "Mobile Hamburger Navigation",
+      "category": "header",
+      "height": 600,
+      "view": "mobile",
+      "variants": [
+        "Push-down accordion",
+        "Tile grid",
+        "Full screen"
+      ],
+      "responsive": "Designed for phones. It shows at all widths so you can preview it. Add lg:hidden to the header if you pair it with a desktop header.",
+      "custom": "Edit links and submenu items in the HTML."
+    },
+    {
+      "prefix": "offcanvas",
+      "name": "Mobile Offcanvas Menu",
+      "category": "header",
+      "height": 600,
+      "view": "mobile",
+      "variants": [
+        "Right drawer",
+        "Left drawer with contacts",
+        "Bottom sheet"
+      ],
+      "responsive": "Designed for phones. Uses the native dialog element, so focus stays inside and Esc closes it.",
+      "custom": "Change w-80 or w-88 to resize a drawer. Add lg:hidden if you use it only on mobile."
+    },
+    {
+      "prefix": "search-nav",
+      "name": "Search Navigation",
+      "category": "header",
+      "height": 520,
+      "view": "desktop",
+      "variants": [
+        "Expanding search bar",
+        "Search with category filter",
+        "Search dialog"
+      ],
+      "responsive": "Search stays usable at every width.",
+      "custom": "Results are a static list filtered in the browser. Edit the items, or remove preventDefault in the search script and set form action to your search page."
+    },
+    {
+      "prefix": "header-cta",
+      "name": "Header with Contact CTA",
+      "category": "header",
+      "height": 280,
+      "view": "desktop",
+      "variants": [
+        "Phone and button",
+        "Expert call block",
+        "Quote strip"
+      ],
+      "responsive": "Below 1024px the links move into a menu button. At 1024px and up the full navigation shows.",
+      "custom": "Change every tel: link and the visible number together."
+    },
+    {
+      "prefix": "hero",
+      "name": "Full-Width Hero Banner",
+      "category": "hero",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Accent rule with proof strip",
+        "Oversized gradient headline",
+        "Stacked headline and banner image"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "Edit the headline, text and links. Replace placeholder images with ones at the same ratio."
+    },
+    {
+      "prefix": "hero-split",
+      "name": "Split Layout Hero",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Text and photo",
+        "Half dark, half image",
+        "Image mosaic"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "Edit the headline, text and links. Replace placeholder images with ones at the same ratio."
+    },
+    {
+      "prefix": "hero-bg",
+      "name": "Hero with Background Image",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Centred overlay",
+        "Card docked at the bottom",
+        "Angled colour panel"
+      ],
+      "responsive": "The image crops to fill at every width.",
+      "custom": "Change the img src. Adjust the overlay opacity so text stays readable on your photo."
+    },
+    {
+      "prefix": "hero-video",
+      "name": "Hero with Background Video",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Full-bleed video",
+        "Framed video below text",
+        "Curved video panel"
+      ],
+      "responsive": "Video plays muted and inline on phones. It stays paused for people who prefer reduced motion.",
+      "custom": "Replace placeholder-video.mp4 with a short, compressed MP4 (under 3 MB works well) and set a poster image."
+    },
+    {
+      "prefix": "hero-cards",
+      "name": "Hero with Image and Floating Cards",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Cards over photo",
+        "Cards overlapping a wide image",
+        "Staggered card grid"
+      ],
+      "responsive": "Floating cards sit in a normal grid on phones so nothing overlaps the text.",
+      "custom": "Edit the headline, text and links. Replace placeholder images with ones at the same ratio."
+    },
+    {
+      "prefix": "hero-stats",
+      "name": "Hero with Statistics",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Figures in a ruled row",
+        "Glass tiles",
+        "Colour stack"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "Change each data-count value and the number inside the span. The figures are samples, not real data."
+    },
+    {
+      "prefix": "hero-cta",
+      "name": "Hero with Multiple CTA Buttons",
+      "category": "hero",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Button row",
+        "Visitor paths",
+        "Stepped blocks"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "Point each link at its page. The tel: link uses a placeholder number."
+    },
+    {
+      "prefix": "hero-slider",
+      "name": "Hero with Slider",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Full-image slides",
+        "Split slides with counter",
+        "Slides with tab navigation"
+      ],
+      "responsive": "Swipe on touch screens, or use arrows, dots and keyboard arrow keys.",
+      "custom": "Add a slide by copying one block inside data-slider-track and adding a matching dot or tab. Update the total shown in variation 2."
+    },
+    {
+      "prefix": "hero-centered",
+      "name": "Hero with Centered Content",
+      "category": "hero",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Quiet and minimal",
+        "Glow with three points",
+        "Flanked by images"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "Edit the headline, text and links. Replace placeholder images with ones at the same ratio."
+    },
+    {
+      "prefix": "hero-left",
+      "name": "Hero with Left-Aligned Content",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Checklist",
+        "With callback form",
+        "Edge image"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "The form in variation 2 validates in the browser. Set its action to your own form handler before going live."
+    },
+    {
+      "prefix": "hero-shapes",
+      "name": "Hero with Animated Shapes",
+      "category": "hero",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Drifting shapes",
+        "Orbit rings",
+        "Morphing image"
+      ],
+      "responsive": "Animation stops for people who prefer reduced motion.",
+      "custom": "Shape colours follow the theme. Remove any ui-float, ui-spin-slow or ui-morph class to stop it moving."
+    },
+    {
+      "prefix": "hero-logos",
+      "name": "Hero with Client Logos",
+      "category": "hero",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Logo row",
+        "Logo panel",
+        "Tilted ribbon"
+      ],
+      "responsive": "Columns stack below 1024px. Headline size steps down on phones.",
+      "custom": "Replace each icon and name with a real client logo, only with their permission."
+    },
+    {
+      "prefix": "about",
+      "name": "About Us, Image Left",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Checklist",
+        "Image with quote badge",
+        "Overlapping panel"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace text and images. Sections have no outside margin, so they sit flush with each other."
+    },
+    {
+      "prefix": "about-right",
+      "name": "About Us, Image Right",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Underlined heading",
+        "Framed image and quote",
+        "Shaped image"
+      ],
+      "responsive": "Stacks on phones. In variation 1 the image moves above the text.",
+      "custom": "Replace text and images. Sections have no outside margin, so they sit flush with each other."
+    },
+    {
+      "prefix": "about-split",
+      "name": "About Us, Split Layout",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Heading and columns",
+        "Half colour, half steps",
+        "Editorial grid"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace text and images. Sections have no outside margin, so they sit flush with each other."
+    },
+    {
+      "prefix": "about-collage",
+      "name": "About Us, Image Collage",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Three-photo grid",
+        "Pill columns",
+        "Bento gallery"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace text and images. Sections have no outside margin, so they sit flush with each other."
+    },
+    {
+      "prefix": "about-video",
+      "name": "About Us, Video Section",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Wide poster",
+        "Dark with checklist",
+        "Shaped still"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Set the video source and poster. Each popup has its own id, so rename it if you paste two copies."
+    },
+    {
+      "prefix": "intro",
+      "name": "Company Introduction",
+      "category": "about",
+      "height": 600,
+      "view": "desktop",
+      "variants": [
+        "Centred welcome",
+        "Statement and facts",
+        "Portrait and speech panel"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace text and images. Sections have no outside margin, so they sit flush with each other."
+    },
+    {
+      "prefix": "mission",
+      "name": "Company Mission and Vision",
+      "category": "about",
+      "height": 600,
+      "view": "desktop",
+      "variants": [
+        "Ruled columns",
+        "Intro and cards",
+        "Offset blocks"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace text and images. Sections have no outside margin, so they sit flush with each other."
+    },
+    {
+      "prefix": "history",
+      "name": "Company History",
+      "category": "about",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Year list",
+        "Photo cards",
+        "Large years"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace the sample years and events with your own. None of them are real."
+    },
+    {
+      "prefix": "timeline",
+      "name": "Company Timeline",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Horizontal line",
+        "Alternating centre line",
+        "Swipeable cards"
+      ],
+      "responsive": "Variation 1 turns vertical below 1024px. Variation 3 scrolls sideways by design.",
+      "custom": "Edit each list item. The phases are samples."
+    },
+    {
+      "prefix": "profile-stats",
+      "name": "Company Profile with Statistics",
+      "category": "about",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Figure grid",
+        "Banner card",
+        "Stepped bars"
+      ],
+      "responsive": "Stacks to one column on phones and two columns from tablet or desktop.",
+      "custom": "Replace the sample figures: change both data-count and the visible number."
+    },
+    {
+      "prefix": "services",
+      "name": "Services Grid, 3 Columns",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Ruled grid",
+        "Gradient icon cards",
+        "Colour mosaic"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "services-4col",
+      "name": "Services Grid, 4 Columns",
+      "category": "services",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Top rule columns",
+        "Dark link cards",
+        "Arched tiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "services-images",
+      "name": "Services with Images",
+      "category": "services",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Photo cards",
+        "Overlay posters",
+        "Alternating panels"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "services-icons",
+      "name": "Services with Icons",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Side heading list",
+        "Diamond icon cards",
+        "Pill rows"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "services-numbered",
+      "name": "Services with Numbered Cards",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Outlined cards",
+        "Watermark numbers",
+        "Sticky heading list"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "services-horizontal",
+      "name": "Horizontal Service Cards",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Enquiry rows",
+        "Image and text pairs",
+        "Staggered bars"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "service-featured",
+      "name": "Featured Service",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Image and checklist",
+        "Dark plan card",
+        "Editorial banner"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "services-carousel",
+      "name": "Services Carousel",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Outlined cards",
+        "Photo cards",
+        "Arched dark cards"
+      ],
+      "responsive": "Shows one card on phones, two on tablets and three on desktop. Swipe, arrows or keyboard.",
+      "custom": "Add or remove list items. Arrows disable themselves at each end."
+    },
+    {
+      "prefix": "product-grid",
+      "name": "Product Showcase Grid",
+      "category": "services",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Four-up catalogue",
+        "Hover zoom cards",
+        "Hero product mosaic"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace names, categories and photos. Enquire links go to #contact."
+    },
+    {
+      "prefix": "product-categories",
+      "name": "Product Categories",
+      "category": "services",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Icon tiles",
+        "Split cards",
+        "Pill portraits"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Point each card at its category page."
+    },
+    {
+      "prefix": "product-detail",
+      "name": "Product Details Preview",
+      "category": "services",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Specification list",
+        "Options and quantity form",
+        "Centred showcase"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "The variation 2 form validates in the browser only. Set its action to your handler. Specifications are samples."
+    },
+    {
+      "prefix": "product-gallery",
+      "name": "Product Image Gallery",
+      "category": "services",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Main image and thumbnails",
+        "Vertical thumbnails",
+        "Mosaic with zoom"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace all three views, including thumbnails and popups. Ids must stay unique on a page."
+    },
+    {
+      "prefix": "product-features",
+      "name": "Product Features",
+      "category": "services",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Centred grid",
+        "Around the product",
+        "Bento layout"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "industry-services",
+      "name": "Industry-Specific Services",
+      "category": "services",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Industry cards",
+        "Industry tabs",
+        "Accordion with image"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "why-icons",
+      "name": "Why Choose Us, Icon Grid",
+      "category": "why",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Open grid",
+        "Dark panel",
+        "Shaped icons"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "why-image",
+      "name": "Why Choose Us, Image and Text",
+      "category": "why",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Points beside photo",
+        "Layered photos",
+        "Angled split"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "why-numbered",
+      "name": "Why Choose Us, Numbered Points",
+      "category": "why",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Circled list",
+        "Gradient numerals",
+        "Stepped bars"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "why-cards",
+      "name": "Why Choose Us, Feature Cards",
+      "category": "why",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Accent cards",
+        "Raised centre card",
+        "Photo edge cards"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "strengths",
+      "name": "Our Strengths",
+      "category": "why",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Ticked list",
+        "Bento with photo",
+        "Large rows"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text and links. Icons are inline SVG you can swap."
+    },
+    {
+      "prefix": "advantages",
+      "name": "Our Advantages",
+      "category": "why",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Comparison table",
+        "Usual way and our way",
+        "Statement and tiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Only claim what your business really does. The comparison rows are samples."
+    },
+    {
+      "prefix": "quality",
+      "name": "Quality Assurance",
+      "category": "why",
+      "height": 680,
+      "view": "desktop",
+      "variants": [
+        "Photo and steps",
+        "Checkpoint cards",
+        "Seal and accordion"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Describe the checks you actually carry out."
+    },
+    {
+      "prefix": "certifications",
+      "name": "Certifications and Standards",
+      "category": "why",
+      "height": 680,
+      "view": "desktop",
+      "variants": [
+        "Certificate cards",
+        "Dark verification list",
+        "Framed certificates"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "These are blank placeholders. Show only certificates you hold, with real numbers."
+    },
+    {
+      "prefix": "counter",
+      "name": "Animated Counter",
+      "category": "stats",
+      "height": 480,
+      "view": "desktop",
+      "variants": [
+        "Plain figures",
+        "Accent cards",
+        "One headline figure"
+      ],
+      "responsive": "Two columns on phones, one row on larger screens.",
+      "custom": "Change data-count and the visible number together. All figures are samples, so use real ones."
+    },
+    {
+      "prefix": "stats-icons",
+      "name": "Statistics with Icons",
+      "category": "stats",
+      "height": 520,
+      "view": "desktop",
+      "variants": [
+        "Icon beside figure",
+        "Dark circles",
+        "Colour blocks"
+      ],
+      "responsive": "Two columns on phones, one row on larger screens.",
+      "custom": "Change data-count and the visible number together. All figures are samples, so use real ones."
+    },
+    {
+      "prefix": "stats-row",
+      "name": "Horizontal Statistics",
+      "category": "stats",
+      "height": 300,
+      "view": "desktop",
+      "variants": [
+        "Ruled strip",
+        "Rounded band",
+        "Arrow steps"
+      ],
+      "responsive": "Figures stack or form two columns on phones.",
+      "custom": "Change data-count and the visible number together. All figures are samples, so use real ones."
+    },
+    {
+      "prefix": "stats-bg",
+      "name": "Statistics with Background Image",
+      "category": "stats",
+      "height": 620,
+      "view": "desktop",
+      "variants": [
+        "Dark overlay",
+        "Card over photo",
+        "Curved split"
+      ],
+      "responsive": "Two columns on phones, one row on larger screens.",
+      "custom": "Change data-count and the visible number together. All figures are samples, so use real ones."
+    },
+    {
+      "prefix": "progress",
+      "name": "Circular Progress Indicators",
+      "category": "stats",
+      "height": 620,
+      "view": "desktop",
+      "variants": [
+        "Ring row",
+        "Dark ring grid",
+        "Large ring with bars"
+      ],
+      "responsive": "Two columns on phones, one row on larger screens.",
+      "custom": "Change data-progress, stroke-dasharray (or width) and the label together."
+    },
+    {
+      "prefix": "achievements",
+      "name": "Achievement Highlights",
+      "category": "stats",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Top rule columns",
+        "Medal cards",
+        "Bento highlights"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "These are placeholders. Add only achievements your company has earned."
+    },
+    {
+      "prefix": "logo-grid",
+      "name": "Client Logo Grid",
+      "category": "clients",
+      "height": 600,
+      "view": "desktop",
+      "variants": [
+        "Ruled grid",
+        "Cards beside heading",
+        "Shaped dark tiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Swap each icon and name for a real logo. Only show companies that have agreed."
+    },
+    {
+      "prefix": "logo-slider",
+      "name": "Client Logo Slider",
+      "category": "clients",
+      "height": 360,
+      "view": "desktop",
+      "variants": [
+        "Moving strip",
+        "Carousel with arrows",
+        "Crossing ribbons"
+      ],
+      "responsive": "Variations 1 and 3 move on their own, with a pause button. Variation 2 swipes.",
+      "custom": "Swap each icon and name for a real logo. Only show companies that have agreed."
+    },
+    {
+      "prefix": "partners",
+      "name": "Partner Logo Section",
+      "category": "clients",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Three cards",
+        "Dark panel list",
+        "Shaped circles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Swap each icon and name for a real logo. Only show companies that have agreed."
+    },
+    {
+      "prefix": "trusted",
+      "name": "Trusted By Section",
+      "category": "clients",
+      "height": 480,
+      "view": "desktop",
+      "variants": [
+        "Single line",
+        "Avatar stack and grid",
+        "Framed block"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Swap each icon and name for a real logo. Only show companies that have agreed."
+    },
+    {
+      "prefix": "cert-logos",
+      "name": "Certifications Logo Grid",
+      "category": "clients",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Six-up row",
+        "Round seals",
+        "Diamond list"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Show only marks your company is entitled to use."
+    },
+    {
+      "prefix": "portfolio-grid",
+      "name": "Portfolio Grid",
+      "category": "portfolio",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Image and caption",
+        "Overlay cards",
+        "Staggered pairs"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace images and project text with your own work."
+    },
+    {
+      "prefix": "masonry",
+      "name": "Portfolio Masonry Layout",
+      "category": "portfolio",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Captioned wall",
+        "Pill labels",
+        "Intro tile wall"
+      ],
+      "responsive": "Columns reduce from four or three down to one or two.",
+      "custom": "Replace images and project text with your own work."
+    },
+    {
+      "prefix": "portfolio-filter",
+      "name": "Portfolio with Filters",
+      "category": "portfolio",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Button row",
+        "Segmented control",
+        "Side menu"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Each item has data-filter-item. Add a button with the same data-filter-by key for a new group."
+    },
+    {
+      "prefix": "project-gallery",
+      "name": "Project Image Gallery",
+      "category": "portfolio",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Even grid",
+        "Feature mosaic",
+        "Swipe strip"
+      ],
+      "responsive": "Tap a photo to open it. Arrow keys and buttons move between photos.",
+      "custom": "Change both the thumbnail src and its data-full and data-caption."
+    },
+    {
+      "prefix": "project-detail",
+      "name": "Project Details",
+      "category": "portfolio",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Facts bar and story",
+        "Story with sidebar",
+        "Banner and stages"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace images and project text with your own work."
+    },
+    {
+      "prefix": "case-study",
+      "name": "Case Study Cards",
+      "category": "portfolio",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Image cards",
+        "Outcome cards",
+        "Story rows"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Publish real results only, with client permission."
+    },
+    {
+      "prefix": "featured-projects",
+      "name": "Featured Projects",
+      "category": "portfolio",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Lead project and list",
+        "Project slider",
+        "Overlapping panels"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace images and project text with your own work."
+    },
+    {
+      "prefix": "before-after",
+      "name": "Before and After Comparison",
+      "category": "portfolio",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Centred slider",
+        "Text beside slider",
+        "Two comparisons"
+      ],
+      "responsive": "Drag, tap or use arrow keys at any width.",
+      "custom": "Use two photos of the same size taken from the same spot."
+    },
+    {
+      "prefix": "industries",
+      "name": "Industries We Serve, Grid",
+      "category": "industries",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Icon tiles",
+        "Dark list",
+        "Colour pills"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Keep only the sectors you really serve."
+    },
+    {
+      "prefix": "industry-cards",
+      "name": "Industries with Image Cards",
+      "category": "industries",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Photo cards",
+        "Tall posters",
+        "Offset captions"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace images and project text with your own work."
+    },
+    {
+      "prefix": "industry-categories",
+      "name": "Industry Categories",
+      "category": "industries",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Grouped lists",
+        "Category tabs",
+        "Colour columns"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit the groups and their links."
+    },
+    {
+      "prefix": "industry-solutions",
+      "name": "Industry Solutions",
+      "category": "industries",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Problem table",
+        "Problem cards",
+        "Questions accordion"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Describe problems and fixes you have actually handled."
+    },
+    {
+      "prefix": "industry-features",
+      "name": "Industry-Specific Features",
+      "category": "industries",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Features with photo",
+        "Icon cards",
+        "Arched photo and steps"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Copy the block once per industry and change the features."
+    },
+    {
+      "prefix": "process",
+      "name": "Our Working Process",
+      "category": "process",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Icon row",
+        "Offset cards",
+        "Image and steps"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit each step to match how you work."
+    },
+    {
+      "prefix": "h-timeline",
+      "name": "Horizontal Process Timeline",
+      "category": "process",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Dotted line",
+        "Stage tabs",
+        "Swipeable blocks"
+      ],
+      "responsive": "Variation 1 turns vertical below 1024px. Variation 3 scrolls sideways.",
+      "custom": "Timings are samples."
+    },
+    {
+      "prefix": "v-timeline",
+      "name": "Vertical Process Timeline",
+      "category": "process",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Numbered line",
+        "Alternating centre line",
+        "Sticky heading"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Timings are samples."
+    },
+    {
+      "prefix": "workflow",
+      "name": "Numbered Workflow",
+      "category": "process",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Ruled numbers",
+        "Floating badges",
+        "Stepped pills"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit the step titles and text."
+    },
+    {
+      "prefix": "dev-steps",
+      "name": "Project Development Steps",
+      "category": "process",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Progress cards",
+        "Accordion",
+        "Three phases"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Change the steps and what the customer receives at each."
+    },
+    {
+      "prefix": "manufacturing",
+      "name": "Manufacturing Process",
+      "category": "process",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Connected row",
+        "Stage tabs with photo",
+        "Photo zigzag"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Describe your own production line."
+    },
+    {
+      "prefix": "team-grid",
+      "name": "Team Members Grid",
+      "category": "team",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Simple grid",
+        "Ringed portraits",
+        "Shaped mosaic"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace names, roles and photos. Add people only with their permission."
+    },
+    {
+      "prefix": "team-profile",
+      "name": "Team Member Profile Cards",
+      "category": "team",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Side photo cards",
+        "Banner cards",
+        "Large alternating profiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace names, roles and photos. Add people only with their permission."
+    },
+    {
+      "prefix": "leadership",
+      "name": "Leadership Team",
+      "category": "team",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Three portraits",
+        "Director note",
+        "Portraits with bio popup"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace names, roles and photos. Add people only with their permission."
+    },
+    {
+      "prefix": "team-social",
+      "name": "Team Member with Social Links",
+      "category": "team",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Round portraits",
+        "Overlay cards",
+        "Contact list"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace #linkedin, the email and the phone number for each person."
+    },
+    {
+      "prefix": "team-carousel",
+      "name": "Team Carousel",
+      "category": "team",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Portraits",
+        "Round cards",
+        "Arched photos"
+      ],
+      "responsive": "Shows one card on phones, two on tablets and three on desktop. Swipe, arrows or keyboard.",
+      "custom": "Replace names, roles and photos. Add people only with their permission."
+    },
+    {
+      "prefix": "testimonial-cards",
+      "name": "Testimonial Cards",
+      "category": "testimonials",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Outlined cards",
+        "Raised cards",
+        "Feature quote"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the placeholder text with real comments, with the customer's permission."
+    },
+    {
+      "prefix": "testimonial-slider",
+      "name": "Testimonial Slider",
+      "category": "testimonials",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Centred quote",
+        "Photo slides",
+        "Speech cards"
+      ],
+      "responsive": "Swipe on touch screens, or use arrows and keyboard.",
+      "custom": "Replace the placeholder text with real comments, with the customer's permission."
+    },
+    {
+      "prefix": "testimonial-photos",
+      "name": "Testimonials with Client Photos",
+      "category": "testimonials",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Round photos",
+        "Split cards",
+        "Large portrait"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the placeholder text with real comments, with the customer's permission."
+    },
+    {
+      "prefix": "video-testimonial",
+      "name": "Video Testimonials",
+      "category": "testimonials",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Three popups",
+        "Inline player",
+        "Shaped tiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the video and poster. Publish only with the customer's consent."
+    },
+    {
+      "prefix": "reviews",
+      "name": "Google Review Style Section",
+      "category": "testimonials",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Header and cards",
+        "Rating summary",
+        "Review carousel"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "No rating is filled in. Enter your real score and reviews, and point Write a Review at your profile."
+    },
+    {
+      "prefix": "feedback-grid",
+      "name": "Customer Feedback Grid",
+      "category": "testimonials",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Ruled grid",
+        "Masonry notes",
+        "Colour blocks"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the placeholder text with real comments, with the customer's permission."
+    },
+    {
+      "prefix": "blog-grid3",
+      "name": "Blog Grid, 3 Columns",
+      "category": "blog",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Image and text",
+        "Accent cards",
+        "Staggered shapes"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "blog-grid2",
+      "name": "Blog Grid, 2 Columns",
+      "category": "blog",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Wide images",
+        "Side photo cards",
+        "Photo tiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "blog-featured",
+      "name": "Blog Featured Layout",
+      "category": "blog",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Lead and list",
+        "Overlap hero",
+        "Bento"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "blog-card-image",
+      "name": "Blog Card with Image",
+      "category": "blog",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Bordered card",
+        "Overlapping panel",
+        "Numbered rows"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "blog-card-category",
+      "name": "Blog Card with Category",
+      "category": "blog",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Colour edge",
+        "Badge on photo",
+        "Shaped colour cards"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "latest-news",
+      "name": "Latest News Section",
+      "category": "blog",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Dated list",
+        "Icon cards",
+        "Stepped pills"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Post only news that is true for your company."
+    },
+    {
+      "prefix": "blog-sidebar",
+      "name": "Blog Sidebar",
+      "category": "blog",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Search and categories",
+        "Topic filter",
+        "Dark search panel"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "related",
+      "name": "Related Articles",
+      "category": "blog",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Three across",
+        "Carousel",
+        "Headline list"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace titles, text, images and links. Dates and authors are placeholders."
+    },
+    {
+      "prefix": "author",
+      "name": "Author Profile Section",
+      "category": "blog",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Byline box",
+        "Centred card",
+        "Split panel"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Add the real writer, photo and links."
+    },
+    {
+      "prefix": "pagination",
+      "name": "Blog Pagination",
+      "category": "blog",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Numbered pages",
+        "Load more",
+        "Previous and next"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Change data-paginate to set items per page. Large blogs should page on the server."
+    },
+    {
+      "prefix": "faq-accordion",
+      "name": "FAQ Accordion",
+      "category": "faq",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Simple list",
+        "Photo and cards",
+        "Large dark rows"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit questions and answers, and check each against your own policy."
+    },
+    {
+      "prefix": "faq-2col",
+      "name": "Two-Column FAQ",
+      "category": "faq",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Two accordions",
+        "Open cards",
+        "Sticky intro"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit questions and answers, and check each against your own policy."
+    },
+    {
+      "prefix": "faq-categories",
+      "name": "FAQ Categories",
+      "category": "faq",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Underline tabs",
+        "Tile tabs",
+        "Side tabs"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit questions and answers, and check each against your own policy."
+    },
+    {
+      "prefix": "faq-search",
+      "name": "FAQ Search Section",
+      "category": "faq",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Search and list",
+        "Header search",
+        "Search with chips"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit questions and answers, and check each against your own policy."
+    },
+    {
+      "prefix": "faq-numbered",
+      "name": "Numbered FAQ Section",
+      "category": "faq",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Ruled list",
+        "Badge cards",
+        "Large numbers"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit questions and answers, and check each against your own policy."
+    },
+    {
+      "prefix": "cta-full",
+      "name": "Full-Width CTA",
+      "category": "cta",
+      "height": 440,
+      "view": "desktop",
+      "variants": [
+        "Centred dark",
+        "Gradient row",
+        "Giant link"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit the headline, text and links."
+    },
+    {
+      "prefix": "cta-split",
+      "name": "Split CTA",
+      "category": "cta",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Two choices",
+        "Photo overlap",
+        "Uneven columns"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Edit both sides and their links."
+    },
+    {
+      "prefix": "cta-bg",
+      "name": "CTA with Background Image",
+      "category": "cta",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Dark overlay",
+        "Card on photo",
+        "Corner block"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the image and text."
+    },
+    {
+      "prefix": "cta-contact",
+      "name": "CTA with Contact Details",
+      "category": "cta",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Three cards",
+        "Dark list",
+        "Big number"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the phone, email and address."
+    },
+    {
+      "prefix": "cta-quote",
+      "name": "Request a Quote CTA",
+      "category": "cta",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Inline form",
+        "Split form",
+        "Popup form"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "cta-brochure",
+      "name": "Download Brochure CTA",
+      "category": "cta",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Slim bar",
+        "Stacked covers",
+        "Colour band"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace assets/brochure-sample.pdf with your file."
+    },
+    {
+      "prefix": "cta-newsletter",
+      "name": "Newsletter CTA",
+      "category": "cta",
+      "height": 440,
+      "view": "desktop",
+      "variants": [
+        "Centred",
+        "Gradient card",
+        "Big headline"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "contact-cards",
+      "name": "Contact Information Cards",
+      "category": "forms",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Four cards",
+        "Gradient cards",
+        "Staggered shapes"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the phone, email, address and opening hours."
+    },
+    {
+      "prefix": "contact-form",
+      "name": "Contact Form",
+      "category": "forms",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Centred card",
+        "Split panel",
+        "Photo and lines"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "enquiry-quick",
+      "name": "Quick Enquiry Form",
+      "category": "forms",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "One-line bar",
+        "Form beside copy",
+        "Fill in the sentence"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "quote-form",
+      "name": "Request a Quote Form",
+      "category": "forms",
+      "height": 900,
+      "view": "desktop",
+      "variants": [
+        "Two columns",
+        "Next-steps sidebar",
+        "Service tiles"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "callback",
+      "name": "Callback Request Form",
+      "category": "forms",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Dark strip",
+        "Card on photo",
+        "Time slots"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "newsletter-form",
+      "name": "Newsletter Form",
+      "category": "forms",
+      "height": 480,
+      "view": "desktop",
+      "variants": [
+        "Boxed",
+        "Topic choices",
+        "Big pill input"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the form action to your form handler. It sends nothing until you do."
+    },
+    {
+      "prefix": "enquiry-steps",
+      "name": "Multi-Step Enquiry Form",
+      "category": "forms",
+      "height": 760,
+      "view": "desktop",
+      "variants": [
+        "Progress bar",
+        "Side steps",
+        "Numbered tabs"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Change the step fieldsets and fields. Set the form action to your handler."
+    },
+    {
+      "prefix": "contact-map",
+      "name": "Contact Form with Map",
+      "category": "forms",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Side by side",
+        "Card over map",
+        "Address panel"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Set the address in data-map-query. The map loads only when the visitor asks. Set the form action too."
+    },
+    {
+      "prefix": "office-cards",
+      "name": "Office Location Cards",
+      "category": "forms",
+      "height": 800,
+      "view": "desktop",
+      "variants": [
+        "Photo cards",
+        "List with map",
+        "Alternating rows"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace office names, addresses, phone, email and the directions links."
+    },
+    {
+      "prefix": "contact-icons",
+      "name": "Contact Details with Icons",
+      "category": "forms",
+      "height": 600,
+      "view": "desktop",
+      "variants": [
+        "List and photo",
+        "Dark strip",
+        "Shape and pills"
+      ],
+      "responsive": "One column on phones, two on tablets, full layout from 1024px.",
+      "custom": "Replace the phone, email, address and opening hours."
+    },
+    {
+      "prefix": "footer-corporate",
+      "name": "Corporate Footer",
+      "category": "footer",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Classic",
+        "Banner on top",
+        "Colour rule"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year."
+    },
+    {
+      "prefix": "footer-multi",
+      "name": "Multi-Column Footer",
+      "category": "footer",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Four columns",
+        "Cards and mobile accordion",
+        "Ruled rows"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year."
+    },
+    {
+      "prefix": "footer-newsletter",
+      "name": "Newsletter Footer",
+      "category": "footer",
+      "height": 680,
+      "view": "desktop",
+      "variants": [
+        "Signup row",
+        "Overlapping card",
+        "Big headline"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year. Set the signup form action."
+    },
+    {
+      "prefix": "footer-contact",
+      "name": "Contact Details Footer",
+      "category": "footer",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Contact column",
+        "Three cards",
+        "Split colour"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year."
+    },
+    {
+      "prefix": "footer-about",
+      "name": "Company About Footer",
+      "category": "footer",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Story and links",
+        "Photo card",
+        "Large statement"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year."
+    },
+    {
+      "prefix": "footer-minimal",
+      "name": "Minimal Footer",
+      "category": "footer",
+      "height": 360,
+      "view": "desktop",
+      "variants": [
+        "Centred",
+        "Slim bar",
+        "Wordmark"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year."
+    },
+    {
+      "prefix": "footer-social",
+      "name": "Social Media Footer",
+      "category": "footer",
+      "height": 600,
+      "view": "desktop",
+      "variants": [
+        "Centred icons",
+        "Tiles",
+        "Large list"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year. Point the social links at your profiles."
+    },
+    {
+      "prefix": "footer-sitemap",
+      "name": "Sitemap Footer",
+      "category": "footer",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Six columns",
+        "Grouped boxes",
+        "Flowing columns"
+      ],
+      "responsive": "Link columns stack on phones and spread out from 768px.",
+      "custom": "Replace company name, links, contact details and the year."
+    },
+    {
+      "prefix": "breadcrumb",
+      "name": "Breadcrumb",
+      "category": "utilities",
+      "height": 320,
+      "view": "desktop",
+      "variants": [
+        "Simple trail",
+        "Page banner",
+        "Pill steps"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    },
+    {
+      "prefix": "backtop",
+      "name": "Back to Top",
+      "category": "utilities",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Square button",
+        "Progress ring",
+        "Bottom tab"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Change data-offset to set when it appears."
+    },
+    {
+      "prefix": "whatsapp",
+      "name": "WhatsApp Button",
+      "category": "utilities",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Round button",
+        "Chat card",
+        "Side tab"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace 910000000000 with your number, with country code."
+    },
+    {
+      "prefix": "call",
+      "name": "Call Button",
+      "category": "utilities",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Pulse circle",
+        "Number pill",
+        "Sales and support"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the tel: link and the visible number."
+    },
+    {
+      "prefix": "mobile-cta",
+      "name": "Sticky Bottom Mobile CTA",
+      "category": "utilities",
+      "height": 560,
+      "view": "mobile",
+      "variants": [
+        "Two buttons",
+        "Icon bar",
+        "Raised centre"
+      ],
+      "responsive": "Shows below 768px only, with a spacer so it does not cover the page end.",
+      "custom": "Replace the phone, email and WhatsApp number."
+    },
+    {
+      "prefix": "share",
+      "name": "Social Sharing",
+      "category": "utilities",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Inline row",
+        "Side rail",
+        "Share menu"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Shares the current page. Add or remove networks in the list."
+    },
+    {
+      "prefix": "cookie",
+      "name": "Cookie Consent",
+      "category": "utilities",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Bottom bar",
+        "Corner card",
+        "Settings panel"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Load tracking scripts from the cookie-consent event only. Match the text to the cookies you really use."
+    },
+    {
+      "prefix": "search-popup",
+      "name": "Search Popup",
+      "category": "utilities",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Centred",
+        "Full screen",
+        "Side panel"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Edit the page list and links."
+    },
+    {
+      "prefix": "popup-newsletter",
+      "name": "Newsletter Popup",
+      "category": "utilities",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Centred",
+        "Photo split",
+        "Corner slide-up"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Change data-popup-delay or data-popup-scroll. Set the form action to your handler."
+    },
+    {
+      "prefix": "popup-lead",
+      "name": "Lead Generation Popup",
+      "category": "utilities",
+      "height": 720,
+      "view": "desktop",
+      "variants": [
+        "Simple form",
+        "Split panel",
+        "Photo header"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Change data-popup-delay or data-popup-scroll. Set the form action to your handler."
+    },
+    {
+      "prefix": "popup-exit",
+      "name": "Exit Intent Popup",
+      "category": "utilities",
+      "height": 600,
+      "view": "desktop",
+      "variants": [
+        "Gentle prompt",
+        "Brochure offer",
+        "Quick question"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    },
+    {
+      "prefix": "loader",
+      "name": "Loading Animation",
+      "category": "utilities",
+      "height": 480,
+      "view": "desktop",
+      "variants": [
+        "Full-screen spinner",
+        "Top bar",
+        "Placeholders"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Call uiLoader.show and uiLoader.hide around slow work."
+    },
+    {
+      "prefix": "error404",
+      "name": "404 Page",
+      "category": "utilities",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Centred",
+        "Quick links",
+        "Search pages"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    },
+    {
+      "prefix": "empty",
+      "name": "No Results / Empty State",
+      "category": "utilities",
+      "height": 560,
+      "view": "desktop",
+      "variants": [
+        "Search with no match",
+        "Empty list",
+        "Helpful links"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    },
+    {
+      "prefix": "success",
+      "name": "Success Message",
+      "category": "utilities",
+      "height": 480,
+      "view": "desktop",
+      "variants": [
+        "Inline alert",
+        "Toast",
+        "Full panel"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    },
+    {
+      "prefix": "error",
+      "name": "Error Message",
+      "category": "utilities",
+      "height": 520,
+      "view": "desktop",
+      "variants": [
+        "Inline alert",
+        "Toast",
+        "Full panel"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    },
+    {
+      "prefix": "tooltip",
+      "name": "Tooltip",
+      "category": "utilities",
+      "height": 360,
+      "view": "desktop",
+      "variants": [
+        "Icon labels",
+        "Rich card",
+        "Info button"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Edit the tooltip text. Keep it short."
+    },
+    {
+      "prefix": "modal",
+      "name": "Modal",
+      "category": "utilities",
+      "height": 640,
+      "view": "desktop",
+      "variants": [
+        "Confirm",
+        "Side drawer",
+        "Image and text"
+      ],
+      "responsive": "Works from 320px up. Floating items stay fixed to the screen edge.",
+      "custom": "Replace the text, links and contact details."
+    }
+  ]
+}

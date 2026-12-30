@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "../../components";
+@source "../../pages";
+@source "../../index.html";
+@source "../js";
+
+/* Maps Tailwind utilities (bg-primary, text-ink ...) to config/theme.css */
+@theme inline {
+  --color-primary: var(--brand-primary);
+  --color-primary-text: var(--brand-primary-text);
+  --color-primary-hover: var(--brand-primary-hover);
+  --color-on-primary: var(--brand-on-primary);
+  --color-secondary: var(--brand-secondary);
+  --color-on-secondary: var(--brand-on-secondary);
+  --color-ink: var(--brand-ink);
+  --color-on-ink: var(--brand-on-ink);
+  --color-surface: var(--brand-surface);
+  --color-muted: var(--brand-muted);
+  --color-body: var(--brand-body);
+  --color-line: var(--brand-line);
+  --font-heading: var(--brand-font-heading);
+  --font-body: var(--brand-font-body);
+  --radius-brand: var(--brand-radius);
+  --shadow-brand: var(--brand-shadow);
+}
+
+@import "./custom.css";

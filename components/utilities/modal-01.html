@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>modal-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../../assets/css/output.css">
+<link rel="stylesheet" href="../../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<!-- component:start -->
+<div class="bg-muted py-12"><div class="ui-container grid justify-items-center gap-4 text-center"><button type="button" data-dialog-open="modal-01-d" aria-haspopup="dialog" class="ui-btn ui-btn-outline bg-surface">Delete draft</button></div></div><dialog id="modal-01-d" aria-labelledby="modal-01-d-t" class="ui-dialog max-h-[calc(100dvh-1.5rem)]! overflow-y-auto bg-surface text-ink m-auto! w-[min(28rem,calc(100%-1.5rem))] rounded-xl"><div class="p-6"><h2 id="modal-01-d-t" class="font-heading text-xl font-extrabold">Delete this draft?</h2><p class="mt-2 text-sm text-body">You can’t undo this.</p><div class="mt-6 flex flex-wrap justify-end gap-2"><button type="button" data-dialog-close autofocus class="ui-btn ui-btn-outline">Cancel</button><button type="button" data-dialog-close data-toast-show="modal-01-m" class="ui-btn ui-btn-primary">Delete</button></div></div></dialog><p id="modal-01-m" hidden role="status" data-toast-timeout="4000" class="bg-muted pb-4 text-center font-semibold text-ink">Draft deleted.</p>
+<!-- component:end -->
+
+<script src="../../assets/js/components.js" defer></script>
+</body>
+</html>

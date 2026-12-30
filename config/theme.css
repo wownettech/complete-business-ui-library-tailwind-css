@@ -1,0 +1,29 @@
+/* ==========================================================================
+   CENTRAL THEME. Change the values here and every component updates.
+   No rebuild needed: pages load this file after output.css.
+   ========================================================================== */
+:root {
+  /* Brand (temporary WOW Net Technology colours) */
+  --brand-primary: #FE6B0C;       /* buttons, highlights */
+  --brand-primary-hover: #E65C00;
+  --brand-on-primary: #152440;    /* text on primary. Navy passes WCAG AA; white does not */
+  --brand-primary-text: #C24E00;  /* orange used as text on light backgrounds */
+  --brand-secondary: #0D7596;
+  --brand-on-secondary: #FFFFFF;
+  --brand-ink: #152440;           /* headings, navigation, dark bars */
+  --brand-on-ink: #FFFFFF;
+
+  /* Neutrals */
+  --brand-surface: #FFFFFF;
+  --brand-muted: #F5F7FA;
+  --brand-body: #525B6A;
+  --brand-line: #E5E7EB;
+
+  /* Type */
+  --brand-font-heading: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --brand-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Shape and depth */
+  --brand-radius: 0.5rem;
+  --brand-shadow: 0 1px 2px rgb(21 36 64 / .06), 0 8px 24px -8px rgb(21 36 64 / .14);
+}

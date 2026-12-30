@@ -1,0 +1,74 @@
+/* Shared component classes. Kept short on purpose. */
+@layer base {
+  :where(a, button, input, select, summary):focus-visible {
+    outline: 2px solid var(--brand-secondary);
+    outline-offset: 2px;
+  }
+  /* Focus ring stays visible on dark bars */
+  :where(.bg-ink) :where(a, button, input, summary):focus-visible { outline-color: var(--brand-primary); }
+}
+
+@layer components {
+  .ui-container { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .ui-btn { @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-brand px-5 text-sm font-semibold whitespace-nowrap transition-colors; }
+  .ui-btn-primary { @apply bg-primary text-on-primary hover:bg-primary-hover; }
+  .ui-btn-secondary { @apply bg-secondary text-on-secondary hover:brightness-110; }
+  .ui-btn-outline { @apply border border-ink/20 text-ink hover:border-ink hover:bg-muted; }
+  .ui-icon-btn { @apply inline-flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-brand transition-colors; }
+  .ui-link { @apply inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-ink transition-colors hover:text-secondary; }
+  .ui-input { @apply min-h-11 w-full min-w-0 rounded-brand border border-line bg-surface px-4 text-base text-ink placeholder:text-body/70; }
+}
+
+/* Native <dialog> used for drawers and popups: focus trap and Esc come free.
+   Base layer, so utility classes can still set colour, size and position. */
+@layer base {
+  dialog.ui-dialog { padding: 0; border: 0; margin: 0; max-width: none; max-height: none; color: inherit; }
+}
+dialog.ui-dialog:not([open]) { display: none; }
+dialog.ui-dialog::backdrop { background: rgb(10 16 30 / .6); }
+dialog.ui-dialog[open] { animation: ui-fade .2s ease-out; }
+@keyframes ui-fade { from { opacity: 0; translate: 0 -6px; } }
+html:has(dialog.ui-dialog[open]) { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Scroll-snap slider track */
+@layer components {
+  .ui-track { @apply relative flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain; scrollbar-width: none; }
+  .ui-track > * { @apply w-full shrink-0 snap-center; }
+}
+
+/* Decorative shapes. Stopped for users who prefer reduced motion. */
+.ui-float { animation: ui-float 6s ease-in-out infinite; }
+.ui-float-slow { animation: ui-float 9s ease-in-out infinite reverse; }
+.ui-spin-slow { animation: ui-spin 28s linear infinite; }
+.ui-morph { animation: ui-morph 12s ease-in-out infinite; }
+@keyframes ui-float { 50% { translate: 0 -18px; } }
+@keyframes ui-spin { to { rotate: 360deg; } }
+@keyframes ui-morph { 50% { border-radius: 60% 40% 35% 65% / 55% 60% 40% 45%; } }
+@media (prefers-reduced-motion: reduce) { .ui-float, .ui-float-slow, .ui-spin-slow, .ui-morph { animation: none; } }
+
+/* Multi-card carousel: card widths are set on the items */
+@layer components {
+  .ui-cards { @apply relative flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-2; scrollbar-width: none; }
+  .ui-cards > * { @apply w-[85%] shrink-0 snap-start sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)]; }
+}
+
+/* Endless logo strip: two identical lists side by side. Pauses on hover, focus or the button. */
+.ui-marquee { display: flex; width: max-content; animation: ui-marquee 30s linear infinite; }
+.ui-marquee-reverse { animation-direction: reverse; }
+[data-marquee]:hover .ui-marquee,
+[data-marquee]:has([data-marquee-pause][aria-pressed="true"]) .ui-marquee { animation-play-state: paused; }
+@keyframes ui-marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ui-marquee { animation: none; width: auto; flex-wrap: wrap; justify-content: center; }
+  .ui-marquee > [aria-hidden="true"] { display: none; }
+  .ui-marquee > ul { flex-wrap: wrap; justify-content: center; }
+  .ui-marquee > ul > li { width: 9.5rem; }
+}
+
+/* Top loading bar */
+.ui-load-bar { animation: ui-load 1.2s ease-in-out infinite; }
+@keyframes ui-load { from { translate: -100% 0; } to { translate: 300% 0; } }

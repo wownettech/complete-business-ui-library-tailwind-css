@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cta-quote-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../../assets/css/output.css">
+<link rel="stylesheet" href="../../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<!-- component:start -->
+<section aria-label="Request a quote" class="bg-surface py-14 lg:py-24">
+  <div class="ui-container"><div class="flex flex-col items-center gap-6 rounded-t-full bg-ink px-6 pt-24 pb-12 text-center text-on-ink lg:pt-36"><span class="grid size-20 place-items-center rounded-full bg-primary text-on-primary"><svg class="size-10 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="M12 11h4" /><path d="M12 16h4" /><path d="M8 11h.01" /><path d="M8 16h.01" /></svg></span><h2 class="max-w-xl font-heading text-3xl font-extrabold text-balance lg:text-5xl">Three fields, one quote</h2><button type="button" data-dialog-open="q3-box" aria-haspopup="dialog" class="ui-btn ui-btn-primary">Request a Quote</button></div><dialog id="q3-box" class="ui-dialog m-auto! w-[min(30rem,calc(100%-1.5rem))] rounded-2xl bg-surface text-body" aria-labelledby="q3-h"><div class="flex items-center justify-between gap-3 pt-2 pr-2 pl-6"><h3 id="q3-h" class="font-heading text-xl font-extrabold text-ink">Request a quote</h3><button type="button" data-dialog-close class="ui-icon-btn text-ink hover:bg-muted" aria-label="Close"><svg class="size-5 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></div><form action="#" method="get" class="grid gap-4 p-6"><div class=""><label for="q3-name" class="text-sm font-bold text-ink">Name</label><input id="q3-name" name="name" type="text" required class="ui-input mt-1" autocomplete=name></div><div class=""><label for="q3-phone" class="text-sm font-bold text-ink">Phone</label><input id="q3-phone" name="phone" type="tel" required class="ui-input mt-1" autocomplete="tel" pattern="[0-9+ \(\)\-]{8,18}"></div><div class=""><label for="q3-need" class="text-sm font-bold text-ink">What do you need?</label><input id="q3-need" name="need" type="text" required class="ui-input mt-1" ></div><button class="ui-btn ui-btn-primary">Send Request</button></form></dialog></div>
+</section>
+<!-- component:end -->
+<script src="../../assets/js/components.js" defer></script>
+</body>
+</html>

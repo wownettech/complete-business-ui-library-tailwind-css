@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>megamenu-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../../assets/css/output.css">
+<link rel="stylesheet" href="../../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<!-- component:start -->
+<header class="relative z-40 bg-surface text-ink">
+  <div class="ui-container flex h-18 items-center justify-between gap-3">
+    <a href="#home" class="flex min-h-11 shrink-0 items-center gap-2 font-heading text-lg font-extrabold text-ink "><span class="grid size-9 place-items-center rounded-brand bg-ink text-primary"><svg class="size-5 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16" /></svg></span><span class="leading-tight">Your<span class="text-primary">Company</span></span></a>
+    <nav aria-label="Main">
+      <ul class="flex items-center gap-6">
+        <li class="hidden md:block"><a href="#about" class="inline-flex min-h-11 items-center text-sm font-semibold">About</a></li>
+        <li data-dropdown>
+          <button type="button" data-dropdown-toggle aria-expanded="false" class="group inline-flex min-h-11 cursor-pointer items-center gap-1 rounded-full bg-muted px-4 text-sm font-bold">Products<svg class="size-4 transition-transform group-aria-expanded:rotate-180 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg></button>
+          <div data-dropdown-menu class="absolute inset-x-0 top-full max-h-[75vh] overflow-y-auto text-body" hidden><div class="border-t-4 border-primary bg-surface shadow-brand"><div class="ui-container grid gap-6 py-6 lg:grid-cols-[1.1fr_1fr]"><a href="#featured" class="relative block overflow-hidden rounded-tr-[4rem] rounded-bl-[4rem]"><img src="../../assets/images/placeholder-wide.svg" alt="Featured product line" width="1600" height="900" loading="lazy" class="h-48 w-full object-cover lg:h-full"><span class="absolute top-0 left-0 rounded-br-3xl bg-primary px-5 py-3 font-heading text-sm font-extrabold text-on-primary">Featured range</span></a><div class="grid gap-3 sm:grid-cols-2"><a href="#machinery" class="rounded-tl-[3rem] bg-ink text-on-ink flex min-h-32 flex-col justify-between gap-4 p-5"><svg class="size-7 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.27 7 3.34" /><path d="m11 13.73-4 6.93" /><path d="M12 22v-2" /><path d="M12 2v2" /><path d="M14 12h8" /><path d="m17 20.66-1-1.73" /><path d="m17 3.34-1 1.73" /><path d="M2 12h2" /><path d="m20.66 17-1.73-1" /><path d="m20.66 7-1.73 1" /><path d="m3.34 17 1.73-1" /><path d="m3.34 7 1.73 1" /><circle cx="12" cy="12" r="2" /><circle cx="12" cy="12" r="8" /></svg><span><span class="block font-heading text-lg font-extrabold">Machinery</span><span class="block text-sm">Filling, sealing, conveying</span></span></a><a href="#packaging" class="bg-muted text-ink hover:bg-line flex min-h-32 flex-col justify-between gap-4 p-5"><svg class="size-7 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /><path d="M12 22V12" /><polyline points="3.29 7 12 12 20.71 7" /><path d="m7.5 4.27 9 5.15" /></svg><span><span class="block font-heading text-lg font-extrabold">Packaging</span><span class="block text-sm">Boxes, films and pallets</span></span></a><a href="#installation" class="bg-muted text-ink hover:bg-line flex min-h-32 flex-col justify-between gap-4 p-5"><svg class="size-7 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" /><path d="M14 6a6 6 0 0 1 6 6v3" /><path d="M4 15v-3a6 6 0 0 1 6-6" /><rect x="2" y="15" width="20" height="4" rx="1" /></svg><span><span class="block font-heading text-lg font-extrabold">Installation</span><span class="block text-sm">Set-up at your site</span></span></a><a href="#maintenance" class="rounded-br-[3rem] bg-secondary text-on-secondary flex min-h-32 flex-col justify-between gap-4 p-5"><svg class="size-7 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg><span><span class="block font-heading text-lg font-extrabold">Maintenance</span><span class="block text-sm">Scheduled and on call</span></span></a></div></div></div></div>
+        </li>
+        <li class="hidden md:block"><a href="#contact" class="inline-flex min-h-11 items-center text-sm font-semibold">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#quote" class="ui-btn ui-btn-primary hidden lg:inline-flex">Get a Quote</a>
+  </div>
+</header>
+<!-- component:end -->
+
+
+<script src="../../assets/js/components.js" defer></script>
+</body>
+</html>

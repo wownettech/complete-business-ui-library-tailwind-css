@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>popup-lead-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../../assets/css/output.css">
+<link rel="stylesheet" href="../../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<!-- component:start -->
+<div class="bg-muted py-12"><div class="ui-container grid justify-items-center gap-4 text-center"><p class="max-w-md text-sm">On a live page this opens by itself after 15 seconds, once per visit.</p><button type="button" data-dialog-open="popup-lead-03-d" aria-haspopup="dialog" class="ui-btn ui-btn-primary">Open enquiry popup</button></div></div><dialog id="popup-lead-03-d" aria-labelledby="popup-lead-03-d-t" data-popup="delay" data-popup-delay="15000" class="ui-dialog max-h-[calc(100dvh-1.5rem)]! overflow-y-auto bg-surface text-ink m-auto! w-[min(28rem,calc(100%-1.5rem))] rounded-xl"><div class="relative"><img src="../../assets/images/placeholder-wide.svg" alt="" width="1600" height="900" loading="lazy" class="aspect-[16/7] w-full object-cover"><button type="button" data-dialog-close class="ui-icon-btn absolute top-2 right-2 z-10 bg-surface text-ink hover:bg-muted" aria-label="Close"><svg class="size-5 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button><div class="relative -mt-10 mx-4 mb-4 rounded-tl-[3rem] rounded-br-[3rem] bg-surface p-6 shadow-brand"><h2 id="popup-lead-03-d-t" class="mb-4 font-heading text-2xl font-extrabold">Start your project</h2><form action="#" method="post" data-form class="grid gap-3"><div class="grid gap-1.5"><label for="popup-lead-03-name" class="text-sm font-semibold">Name</label><input id="popup-lead-03-name" name="name" type="text" required class="ui-input" autocomplete="name"></div><div class="grid gap-1.5"><label for="popup-lead-03-phone" class="text-sm font-semibold">Phone</label><input id="popup-lead-03-phone" name="phone" type="tel" required class="ui-input" autocomplete="tel" pattern="[0-9+ \(\)\-]{8,18}" title="8 to 18 digits, spaces or + ( ) -"></div><div class="grid gap-1.5"><label for="popup-lead-03-email" class="text-sm font-semibold">Email</label><input id="popup-lead-03-email" name="email" type="email" required class="ui-input" autocomplete="email"></div><button type="submit" class="ui-btn ui-btn-primary">Send my details</button><p data-form-status role="status" class="text-sm font-semibold" hidden></p></form></div></div></dialog>
+<!-- component:end -->
+
+<script src="../../assets/js/components.js" defer></script>
+</body>
+</html>

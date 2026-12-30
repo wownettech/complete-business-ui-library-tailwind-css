@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>contact-map-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../../assets/css/output.css">
+<link rel="stylesheet" href="../../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<!-- component:start -->
+<section id="contact" class="bg-surface py-14 lg:py-24">
+  <div class="ui-container"><div class="max-w-2xl"><h2 class="font-heading text-3xl font-extrabold leading-tight text-balance text-ink lg:text-4xl">Find us or write to us</h2></div><div class="mt-8 grid gap-6 lg:grid-cols-2"><div class="text-ink"><form action="#" method="post" data-form class="grid gap-4"><div class="grid gap-4 sm:grid-cols-2"><div class="grid content-start gap-1.5 "><label for="contact-map-01-name" class="text-sm font-semibold">Name</label><input id="contact-map-01-name" name="name" type="text" class="ui-input" required autocomplete="name"></div><div class="grid content-start gap-1.5 "><label for="contact-map-01-email" class="text-sm font-semibold">Email</label><input id="contact-map-01-email" name="email" type="email" class="ui-input" required autocomplete="email"></div></div><div class="grid content-start gap-1.5 "><label for="contact-map-01-message" class="text-sm font-semibold">Message</label><textarea id="contact-map-01-message" name="message" rows="4" class="ui-input py-3" required></textarea></div><button type="submit" class="ui-btn ui-btn-primary justify-self-start">Send message<svg class="size-4 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></button><p data-form-status role="status" class="text-sm font-semibold" hidden></p></form></div><div id="contact-map-01-map" data-map data-map-query="Your address, City" class="relative overflow-hidden rounded-xl bg-muted text-ink min-h-80">
+  <div data-map-view class="absolute inset-0 grid place-content-center justify-items-center gap-3 bg-[linear-gradient(var(--color-line)_1px,transparent_1px),linear-gradient(90deg,var(--color-line)_1px,transparent_1px)] bg-size-[2.5rem_2.5rem] p-4 text-center">
+    <span class="grid size-14 place-items-center rounded-full bg-primary text-on-primary"><svg class="size-7 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg></span>
+    <button type="button" data-map-load class="ui-btn ui-btn-secondary">Load map</button>
+    <p class="max-w-xs text-xs text-body">Loading the map connects to Google Maps.</p>
+  </div>
+</div></div></div>
+</section>
+<!-- component:end -->
+<script src="../../assets/js/components.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>callback-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../../assets/css/output.css">
+<link rel="stylesheet" href="../../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<!-- component:start -->
+<section class="bg-ink py-8 text-on-ink">
+  <div class="ui-container grid items-center gap-5 lg:grid-cols-[1fr_2fr]">
+    <div><h2 class="font-heading text-2xl font-extrabold">Ask for a callback</h2><p class="text-sm">Leave your number and we will ring you.</p></div>
+    <form action="#" method="post" data-form class="grid gap-2"><div class="grid gap-3 sm:grid-cols-[1fr_1fr_auto] sm:items-end"><div class="grid content-start gap-1.5 "><label for="callback-01-name" class="text-sm font-semibold">Name</label><input id="callback-01-name" name="name" type="text" class="ui-input" required autocomplete="name"></div><div class="grid content-start gap-1.5 "><label for="callback-01-phone" class="text-sm font-semibold">Phone</label><input id="callback-01-phone" name="phone" type="tel" class="ui-input" required autocomplete="tel" pattern="[0-9+ \(\)\-]{8,18}" title="8 to 18 digits, spaces or + ( ) -"></div><button type="submit" class="ui-btn ui-btn-primary ">Call me<svg class="size-4 shrink-0" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></button></div><p data-form-status role="status" class="text-sm font-semibold" hidden></p></form>
+  </div>
+</section>
+<!-- component:end -->
+<script src="../../assets/js/components.js" defer></script>
+</body>
+</html>

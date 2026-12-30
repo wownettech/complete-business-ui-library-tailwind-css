@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business UI Component Library</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/output.css">
+<link rel="stylesheet" href="../config/theme.css">
+</head>
+<body class="bg-surface font-body text-body">
+<header class="sticky top-0 z-20 flex flex-wrap items-center gap-3 border-b border-line bg-surface px-4 py-3">
+  <button type="button" id="menu" class="ui-btn ui-btn-outline !px-3 lg:hidden" aria-controls="sidebar" aria-expanded="false">Categories</button>
+  <p class="mr-auto font-heading text-lg font-extrabold text-ink">Business <span class="text-primary">UI</span> Library</p>
+  <label for="search" class="sr-only">Search components by name</label>
+  <input id="search" type="search" class="ui-input sm:!w-80" placeholder="Search by name, e.g. sticky">
+</header>
+<div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)]">
+  <aside id="sidebar" class="border-line bg-surface p-3 max-lg:hidden max-lg:border-b lg:sticky lg:top-[4.3rem] lg:h-[calc(100dvh-4.3rem)] lg:overflow-y-auto lg:border-r">
+    <nav aria-label="Component categories"><ul id="categories" class="space-y-1"></ul></nav>
+    <p id="progress" class="mt-4 px-3 text-xs"></p>
+    <p class="mt-2 px-3 text-xs"><a class="font-semibold text-secondary underline" href="home-demo.html">Open demo website</a></p>
+    <p class="mt-2 px-3 text-xs"><a class="font-semibold text-secondary underline" href="documentation.html">Read the documentation</a></p>
+  </aside>
+  <main class="min-w-0 p-4 lg:p-6">
+    <h1 class="sr-only">Component library</h1>
+    <div id="styles" role="group" aria-label="Layout style" class="mb-3 flex flex-wrap gap-2"></div>
+    <p id="count" class="mb-4 text-sm" role="status"></p>
+    <p id="empty" class="rounded-xl border border-dashed border-line p-8 text-center" hidden>No component matches that name.</p>
+    <div id="previews" class="space-y-12"></div>
+  </main>
+</div>
+<p id="live" class="sr-only" aria-live="polite"></p>
+<script src="../assets/js/library-data.js"></script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
